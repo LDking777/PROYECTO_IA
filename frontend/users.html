@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Users Management</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+</head>
+<body>
+  <main>
+    <h1>Usuarios</h1>
+    <div>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <section>
+      <h2>Crear usuario</h2>
+      <form id="userForm">
+        <input id="userName" placeholder="Nombre" required />
+        <input id="userEmail" type="email" placeholder="Email" required />
+        <input id="userPassword" type="password" placeholder="Password" required />
+        <button type="submit">Crear</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Lista de usuarios</h2>
+      <table id="usersTable" class="display" style="width:100%">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Creado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <p><a href="index.html">← Back</a></p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/users.js"></script>
+</body>
+</html>

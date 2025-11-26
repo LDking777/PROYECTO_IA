@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products / Inventory</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Products / Inventory</h1>
+    <div>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <section>
+      <h2>Add Product</h2>
+      <form id="itemForm">
+        <input id="itemCompanyId" placeholder="Company ID" required />
+        <input id="itemSku" placeholder="SKU" />
+        <input id="itemName" placeholder="Name" required />
+        <input id="itemQuantity" type="number" placeholder="Quantity" value="0" />
+        <input id="itemPrice" type="number" step="0.01" placeholder="Price" />
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Items</h2>
+      <ul id="itemList"></ul>
+    </section>
+
+    <p><a href="index.html">← Back</a></p>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
