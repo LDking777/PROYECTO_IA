@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot Inteligente</title>
+  <link rel="stylesheet" href="/model_static/css/style.css">
+</head>
+<body>
+
+  <div id="chatbox">
+    <h2>🤖 Chatbot (voz)</h2>
+    <div style="margin-bottom:8px">
+      <label><input type="checkbox" id="useAudio" /> Responder con voz</label>
+    </div>
+    <div id="messages"></div>
+    <form id="chatForm">
+      <button type="button" id="micBtn" title="Hablar" style="margin-right:8px">🎤</button>
+      <input type="text" id="userInput" placeholder="Escribe tu mensaje..." autocomplete="off" />
+      <div id="recStatus" style="display:inline-block;margin-left:8px;color:#d00;font-weight:bold"></div>
+    </form>
+  </div>
+
+   <script src="/model_static/js/app.js"></script>
+</body>
+</html>

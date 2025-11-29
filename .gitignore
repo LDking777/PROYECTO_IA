@@ -1,1 +1,37 @@
-backend/node_modules/
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Entornos Virtuales (Python) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python (Bytecode y cache) ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Node.js (Legacy Backend) ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- Variables de Entorno y Secretos (CRÍTICO) ---
+# Ignora cualquier archivo .env en cualquier carpeta
+.env
+.env.development
+.env.production
+backend/.env
+model/.env
+backend_flask/.env
+
+# --- Base de Datos ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Logs y archivos temporales ---
+*.log
